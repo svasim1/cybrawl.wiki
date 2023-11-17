@@ -1,4 +1,4 @@
-Currently, there are 15 maps in the game. These do not include the singleplayer Guide maps, serving as a tutorial for new players. 
+Currently, there are 15 maps in the game. These do not include the singleplayer Guide maps, serving as a tutorial for new players. For any clarifications or questions regarding the general map standards, click [here](https://github.com/svasim1/cybrawl/wiki/standards).
 
 01. [Pits](https://github.com/svasim1/cybrawl/wiki/pits)
 02. [Vantage](https://github.com/svasim1/cybrawl/wiki/vantage)

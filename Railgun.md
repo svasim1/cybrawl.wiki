@@ -1,0 +1,3 @@
+(https://github.com/svasim1/cybrawl/wiki/Sidearm)
+
+The Railgun is an electromagnetic rifle with a powerful slug. With close to infinite range, no spread and the ability to destroy [robots](https://github.com/svasim1/cybrawl/wiki/robot) in just two hits, the railgun is seen as the pinnacle of long range battles. Most [maps](https://github.com/svasim1/cybrawl/wiki/maps) featuring the railgun have large open areas which allow for long sight lines. The most direct competition to the sniper is the [Sidearm](https://github.com/svasim1/cybrawl/wiki/Sidearm) which shares many of its traits in moderation.

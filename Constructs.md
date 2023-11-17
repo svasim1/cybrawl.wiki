@@ -2,7 +2,7 @@ A Map Construct, also known as a Blueprint, is the pixeldrawn outline showing ho
 
 First and foremost, a black pixel will always refer to a wall. There is no exception to this, and as a rule of thumb, this can be followed to easily grasp the shape and gameplay of a map at first glance.
 The large areas of wall placed behind other walls are inaccessible by all means. Despite this, such areas are shown on the map constructs just the same as areas of empty space; in light gray or white pixels. To discern whether an area is wall or empty, you must remember two things: <br>
-   1. There may only ever be one single continuous area of empty space, and any are secluded by walls must therefore be an area of wall. <br>
+   1. There may only ever be one single continuous area of empty space, and any area secluded by walls must therefore be an area of wall. <br>
    2. Robots, spawners, saws and levitatation pads may only ever be placed in areas of empty space and never inside of walls. <br><br>
 
 Robot spawns always come in pairs of two, and are shown as 1x1 copper-colored pixels. <br><br>

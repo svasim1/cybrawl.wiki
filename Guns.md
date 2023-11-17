@@ -1,4 +1,4 @@
-There are 5 guns in the game.
+There are 6 guns in the game. One of which can only be attained during the tutorial through spawns in the guide maps.
 
 1. [Sidearm](https://github.com/svasim1/cybrawl/wiki/Sidearm)
 2. [Railgun](https://github.com/svasim1/cybrawl/wiki/Railgun)

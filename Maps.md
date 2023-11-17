@@ -1,0 +1,17 @@
+Currently, there are 15 maps in the game. These do not include the singleplayer Guide maps, serving as a tutorial for new players. 
+
+01. [Pits](https://github.com/svasim1/cybrawl/wiki/pits)
+02. [Vantage](https://github.com/svasim1/cybrawl/wiki/vantage)
+03. [Nucleus](https://github.com/svasim1/cybrawl/wiki/nucleus)
+04. [Pyramids](https://github.com/svasim1/cybrawl/wiki/pyramids)
+05. [Cramped](https://github.com/svasim1/cybrawl/wiki/cramped)
+06. [Spider](https://github.com/svasim1/cybrawl/wiki/spider)
+07. [Pillars](https://github.com/svasim1/cybrawl/wiki/pillars)
+08. [Valley](https://github.com/svasim1/cybrawl/wiki/valley)
+09. [Pistons](https://github.com/svasim1/cybrawl/wiki/pistons)
+10. [Forest](https://github.com/svasim1/cybrawl/wiki/forest)
+11. [Levels](https://github.com/svasim1/cybrawl/wiki/levels)
+12. [Sob](https://github.com/svasim1/cybrawl/wiki/sob)
+13. [Tone](https://github.com/svasim1/cybrawl/wiki/tone)
+14. [Metro](https://github.com/svasim1/cybrawl/wiki/metro)
+15. [Seer](https://github.com/svasim1/cybrawl/wiki/seer)

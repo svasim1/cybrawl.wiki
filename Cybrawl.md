@@ -1,3 +1,3 @@
-Welcome to the Cybrawl wiki!
+Cybrawl is a two-dimensional platformer couch combat game filled with intense action and weapons of the future. Take the role of seventh generation military constructs and battle your way through a cyber warzones. Call down attacks from the void, tear rifts in space, shoot bolts at supersonic speeds, or summon the power of nebulas, all to crush your foes. With endless weaponry, endless maps, and endless movement options, there is no one way to win in Cybrawl.
 
-Cybrawl is a two-dimensional platformer couch combat game filled with intense action and weapons of the future.
+Our game has been heavily inspired by indie titles such as Stick Fight, Chaos Faction 2, Duck Game and Square Brawl. We owe these games a huge service and are happy to have our title placed beside them. 
